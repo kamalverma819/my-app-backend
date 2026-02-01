@@ -37,8 +37,11 @@ import com.example.New.Lotus.entity.PurchaseInvoice;
 import com.example.New.Lotus.entity.SalesInvoice;
 
 import jakarta.servlet.http.HttpServletResponse;
+import lombok.extern.java.Log;
+import lombok.extern.log4j.Log4j;
 
 
+@Log
 @RestController
 @RequestMapping("/api/sales")
 public class SalesController {
@@ -342,7 +345,7 @@ public class SalesController {
             @RequestParam(required = false) String to,
             HttpServletResponse response
     ) throws IOException {
-
+    	log.info("DOWNLOADING report start...");
         List<SalesInvoice> sales;
         double totalTaxableAmount = 0.0;
         double totalCgstAmt = 0.0;
