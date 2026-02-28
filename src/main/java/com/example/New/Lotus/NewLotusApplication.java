@@ -24,7 +24,8 @@ public class NewLotusApplication {
 	            .allowedOrigins(
 	                    "http://localhost:8080", 
 	                    "http://localhost:3000", 
-	                    "https://my-app-frontend-1-7h0h.onrender.com"
+	                    "https://my-app-frontend-1-7h0h.onrender.com",
+	                    "https://my-app-frontend-cpeu.onrender.com"
 	                )	                
 	            .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                  .allowedHeaders("*")
