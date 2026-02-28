@@ -29,8 +29,9 @@ public class NewLotusApplication {
 	                    "https://my-app-frontend-cpeu.onrender.com"
 	                )	                
 	            .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
-                 .allowedHeaders("*")
-                 .allowCredentials(true);
+	            .allowedHeaders("Authorization", "Content-Type", "Accept", "X-Requested-With")
+	            .exposedHeaders("Content-Disposition")
+	            .allowCredentials(true);
 	     }
 	 };
 	}

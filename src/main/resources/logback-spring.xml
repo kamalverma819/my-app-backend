@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+
+    <property name="CONSOLE_LOG_PATTERN" value="%d{yyyy-MM-dd HH:mm:ss.SSS} %5p [%15.15t] %-40.40logger{39} : %m%n%wEx"/>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${CONSOLE_LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- App logs: debug for auth/filter, info for business -->
+    <logger name="com.example.New.Lotus.config.JwtAuthFilter" level="DEBUG"/>
+    <logger name="com.example.New.Lotus.Controller.AuthController" level="INFO"/>
+    <logger name="com.example.New.Lotus.service.EmailService" level="INFO"/>
+    <logger name="com.example.New.Lotus.service.OtpService" level="DEBUG"/>
+    <logger name="com.example.New.Lotus.service.JwtService" level="DEBUG"/>
+
+    <!-- Spring Security (set to DEBUG to trace filter chain) -->
+    <logger name="org.springframework.security" level="INFO"/>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>
