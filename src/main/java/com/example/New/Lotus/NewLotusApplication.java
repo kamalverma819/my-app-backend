@@ -22,6 +22,7 @@ public class NewLotusApplication {
 	         registry.addMapping("/**")
 //	         .allowedOrigins("*")    all origins for testing (not recommended for production)
 	            .allowedOrigins(
+	                    "http://localhost:8080", 
 	                    "http://localhost:3000", 
 	                    "https://my-app-frontend-1-7h0h.onrender.com"
 	                )	                
